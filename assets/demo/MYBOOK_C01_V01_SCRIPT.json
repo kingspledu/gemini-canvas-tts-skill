@@ -1,11 +1,14 @@
 {
   "schema_version": "canvas-tts-1",
   "chapter": 1,
-  "title": "닫히지 않은 문",
+  "title": "예제 장",
   "language": "ko-KR",
   "revision": "V01",
   "model": "gemini-2.5-flash-preview-tts",
   "execution_mode": "canvas-host",
+  "editorial_status": "reviewed",
+  "audio_generation_verified": false,
+  "audio_listening_verified": false,
   "cast_revision": "V01",
   "cast_sha256": "f103e1e2f76a649b126a4df47a370e191b3c386aab68a334400663c65b4b5821",
   "voices": {
@@ -15,7 +18,7 @@
   "scenes": [
     {
       "scene_id": "C01",
-      "title": "닫히지 않은 문",
+      "title": "예제 장",
       "segments": [
         {
           "id": "C01_0000",
@@ -24,7 +27,7 @@
           "cast_id": "narrator",
           "text": "미나는 젖은 우산을 접고 서점 문 앞에 섰다. 불은 켜져 있었지만 안에서는 아무 소리도 들리지 않았다.",
           "scene_id": "door01",
-          "filename": "BOOKSHOP_C01_V01_0000_door01_NARRATOR.wav",
+          "filename": "MYBOOK_C01_V01_0000_door01_NARRATOR.wav",
           "voice": "Charon",
           "model": "gemini-2.5-flash-preview-tts",
           "cast_revision": "V01",
@@ -42,6 +45,12 @@
             "nonverbal": "웃음·울음·기침·숨 고르기는 장면 근거가 있을 때만 짧게 연기한다. 지시문을 읽지 않는다.",
             "cough_rule": "원문에 없는 기침·울음·비명·노래·음악을 임의로 넣지 않는다.",
             "audio_effect": "dry"
+          },
+          "review": {
+            "attribution": "confirmed",
+            "classification": "confirmed",
+            "performance": "confirmed",
+            "evidence": "서술 문단의 행동 주체와 관찰 시점을 확인했다."
           }
         },
         {
@@ -51,7 +60,7 @@
           "cast_id": "mina",
           "text": "계세요? 아직 문 열었나요?",
           "scene_id": "door01",
-          "filename": "BOOKSHOP_C01_V01_0001_door01_MINA.wav",
+          "filename": "MYBOOK_C01_V01_0001_door01_MINA.wav",
           "voice": "Kore",
           "model": "gemini-2.5-flash-preview-tts",
           "cast_revision": "V01",
@@ -69,6 +78,12 @@
             "nonverbal": "웃음·울음·기침·숨 고르기는 장면 근거가 있을 때만 짧게 연기한다. 지시문을 읽지 않는다.",
             "cough_rule": "원문에 없는 기침·울음·비명·노래·음악을 임의로 넣지 않는다.",
             "audio_effect": "dry"
+          },
+          "review": {
+            "attribution": "confirmed",
+            "classification": "confirmed",
+            "performance": "confirmed",
+            "evidence": "문 너머 상대를 부르는 직접 대사로 확인했다."
           }
         },
         {
@@ -78,7 +93,7 @@
           "cast_id": "mina",
           "text": "그냥 돌아갈까. 그래도 오늘은 꼭 그 책을 찾고 싶어.",
           "scene_id": "door01",
-          "filename": "BOOKSHOP_C01_V01_0002_door01_MINA.wav",
+          "filename": "MYBOOK_C01_V01_0002_door01_MINA.wav",
           "voice": "Kore",
           "model": "gemini-2.5-flash-preview-tts",
           "cast_revision": "V01",
@@ -96,6 +111,12 @@
             "nonverbal": "웃음·울음·기침·숨 고르기는 장면 근거가 있을 때만 짧게 연기한다. 지시문을 읽지 않는다.",
             "cough_rule": "원문에 없는 기침·울음·비명·노래·음악을 임의로 넣지 않는다.",
             "audio_effect": "echo-v4"
+          },
+          "review": {
+            "attribution": "confirmed",
+            "classification": "confirmed",
+            "performance": "confirmed",
+            "evidence": "괄호 없는 1인칭 내적 발화로 확인했다."
           }
         }
       ]

@@ -1,6 +1,6 @@
 {
   "schema": "audio-index-1",
-  "prefix": "BOOKSHOP",
+  "prefix": "MYBOOK",
   "revision": "V01",
   "segments": [
     {
@@ -11,7 +11,7 @@
       "speaker": "나레이터",
       "kind": "narration",
       "cast_id": "narrator",
-      "filename": "BOOKSHOP_C01_V01_0000_door01_NARRATOR.wav",
+      "filename": "MYBOOK_C01_V01_0000_door01_NARRATOR.wav",
       "voice": "Charon",
       "model": "gemini-2.5-flash-preview-tts",
       "cast_revision": "V01",
@@ -26,7 +26,7 @@
       "speaker": "미나",
       "kind": "dialogue",
       "cast_id": "mina",
-      "filename": "BOOKSHOP_C01_V01_0001_door01_MINA.wav",
+      "filename": "MYBOOK_C01_V01_0001_door01_MINA.wav",
       "voice": "Kore",
       "model": "gemini-2.5-flash-preview-tts",
       "cast_revision": "V01",
@@ -41,7 +41,7 @@
       "speaker": "미나",
       "kind": "monologue",
       "cast_id": "mina",
-      "filename": "BOOKSHOP_C01_V01_0002_door01_MINA.wav",
+      "filename": "MYBOOK_C01_V01_0002_door01_MINA.wav",
       "voice": "Kore",
       "model": "gemini-2.5-flash-preview-tts",
       "cast_revision": "V01",
@@ -50,6 +50,6 @@
     }
   ],
   "full_mp3": [
-    "BOOKSHOP_C01_V01_FULL.mp3"
+    "MYBOOK_C01_V01_FULL.mp3"
   ]
 }

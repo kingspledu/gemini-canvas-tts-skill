@@ -43,8 +43,14 @@ python scripts/build.py source.txt --prefix MYBOOK --title "작품명" --out out
 
 ## 포함 자산
 
-- `assets/canvas-template.html`: 기존 파우스트 V04 제작기에서 작품 정보를 분리한 실제 HTML. 개별 생성, 일괄 처리, 수동 저장, 폴더/선택 파일 검사, 재시도 보고서, MP3 합치기 포함.
+- `assets/canvas-template.html`: 작품 정보를 입력으로 받는 재사용 HTML 템플릿. 개별 생성, 일괄 처리, 수동 저장, 폴더/선택 파일 검사, 재시도 보고서, MP3 합치기 포함.
 - `assets/demo/*.html`: 예제 원고로 이미 생성된 실행용 HTML. 템플릿 토큰이 없는 파일을 Canvas에 사용한다.
 - `scripts/build.py`: 다른 작품용 HTML 및 색인을 만드는 재사용 생성기.
 - `scripts/verify.cjs`, `scripts/self_test.py`: 자동 검증. 실제 모델 생성·사람의 청취·Canvas 호스트 기능을 대신하지 않는다.
 - `references/provenance.md`: 제작 계기, 원본 파일, 공식 문서와 제약.
+
+## 작품 독립성과 문서 배포 검증
+
+배포용 지침·기본 템플릿·예제 제목·예제 파일명에 특정 작품의 식별자를 고정하지 않는다. `예제 작품`, `예제 장`, `MYBOOK`을 사용하고 실제 제작 시 사용자 입력으로 바꾼다. 예제의 가상 인물·짧은 대사는 구조 검증용이며 사용자 원문에 섞지 않는다. 모델명과 공식 문서명은 기술 식별자로 유지한다.
+
+문서를 바꾸면 `python scripts/build_guide.py`로 공개 페이지를 다시 만들고 `python scripts/verify_guide.py`로 원문 복사본·SHA·내부 링크를 확인한다. 예제를 바꾸면 `python scripts/build.py assets/example-book.json --out assets/demo`와 `node scripts/verify.cjs assets/demo`를 실행한다. 자동 검증 결과와 실제 Canvas 생성·청취 결과를 구분한다.

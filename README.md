@@ -1,6 +1,6 @@
 # Gemini Canvas 드라마 TTS 스킬
 
-원문 또는 선택한 각색 원고를 장별 TTS HTML과 음성 파일명 색인으로 제작합니다. 기존 파우스트 V04 제작기의 다운로드·검증·재시도·MP3 합치기 기능을 다른 작품에도 사용할 수 있게 분리했습니다.
+원문 또는 선택한 각색 원고를 장별 TTS HTML과 음성 파일명 색인으로 제작합니다. 다운로드·검증·재시도·MP3 합치기 기능을 작품과 독립적인 템플릿으로 제공합니다.
 
 ## 설치
 
@@ -23,7 +23,7 @@ node scripts/verify.cjs output
 python scripts/self_test.py
 ```
 
-완성 HTML 예제: [BOOKSHOP_C01_V01_GEMINI_CANVAS_TTS.html](assets/demo/BOOKSHOP_C01_V01_GEMINI_CANVAS_TTS.html). GitHub 파일 보기에서는 소스이므로 파일을 다운로드하거나 Raw 내용을 복사해 Canvas에서 실행합니다.
+완성 HTML 예제: [MYBOOK_C01_V01_GEMINI_CANVAS_TTS.html](assets/demo/MYBOOK_C01_V01_GEMINI_CANVAS_TTS.html). GitHub 파일 보기에서는 소스이므로 파일을 다운로드하거나 Raw 내용을 복사해 Canvas에서 실행합니다.
 
 TXT 모드는 원문을 그대로 나레이션으로 보존합니다. 대사·독백과 고정 화자를 지정하려면 [예제 JSON](assets/example-book.json)을 사용합니다. 사용자 원고를 요약하거나 임의 각색하지 않습니다.
 
